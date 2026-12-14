@@ -1,12 +1,14 @@
 Name:           hash-o-matic
 Version:        1.0.1
 Release:        2
-Summary:        Simple hash validator allowing to compare two files, generate the checksum of a file and verify if a hash matches a file.
+Summary:        Compare files and verify checksums
 License:        LGPL-2.1
+Group:          Graphical desktop/KDE
 URL:            https://apps.kde.org/pl/hashomatic/
 Source0:        https://download.kde.org/stable/hash-o-matic/hash-o-matic-%{version}.tar.xz
 
 BuildRequires:  cmake ninja git
+BuildRequires:  cmake(ECM)
 BuildRequires:  cmake(KF6Config)
 BuildRequires:  cmake(KF6CoreAddons)
 BuildRequires:  cmake(KF6DBusAddons)
@@ -31,7 +33,8 @@ BuildRequires:  cmake(Qt6Test)
 BuildRequires:  qt6-qtbase-theme-gtk3
 
 %description
-Simple hash validator allowing to compare two files, generate the checksum of a file and verify if a hash matches a file.
+Simple hash validator. It compares two files, generates a checksum,
+and checks whether a hash matches a file.
 
 %prep
 %autosetup -p1
