@@ -1,6 +1,6 @@
 Name:           hash-o-matic
 Version:        1.0.1
-Release:        1
+Release:        2
 Summary:        Simple hash validator allowing to compare two files, generate the checksum of a file and verify if a hash matches a file.
 License:        LGPL-2.1
 URL:            https://apps.kde.org/pl/hashomatic/
